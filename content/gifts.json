@@ -35,6 +35,15 @@
    "boostMultiplier": 2,
    "from": "Peter, the developer",
    "minBuild": 36
+  },
+  {
+   "id": "everyone-202611181226",
+   "toEveryone": true,
+   "title": "Time to update",
+   "message": "A new Guessport is out, and the whole Word Trip is free now. Open the App Store and tap Update to get it.",
+   "xp": 100,
+   "maxBuild": 37,
+   "from": "Peter, the developer"
   }
  ]
 }
