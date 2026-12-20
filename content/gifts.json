@@ -44,6 +44,18 @@
    "xp": 100,
    "maxBuild": 37,
    "from": "Peter, the developer"
+  },
+  {
+   "id": "everyone-202612201226",
+   "toEveryone": true,
+   "title": "Thank you",
+   "message": "Thanks for playing Guessport. Here is something for your garden.",
+   "miles": 100,
+   "boostMinutes": 30,
+   "boostMultiplier": 2,
+   "until": "2027-01-03",
+   "from": "Peter, the developer",
+   "minBuild": 45
   }
  ]
 }
