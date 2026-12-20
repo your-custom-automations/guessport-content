@@ -1,12 +1,12 @@
 {
- "version": "2026.11.10.1521",
- "photosBase": "https://cdn.jsdelivr.net/gh/your-custom-automations/guessport-content@1af1213554603393bb8686e3c2fa19a77c5174ee/photos",
+ "version": "2026.12.19.2356",
+ "photosBase": "https://cdn.jsdelivr.net/gh/your-custom-automations/guessport-content@5775177888333ed70b657d6477744b4d4dcb9f5c/photos",
  "files": {
-  "photo_credits": "https://cdn.jsdelivr.net/gh/your-custom-automations/guessport-content@1af1213554603393bb8686e3c2fa19a77c5174ee/content/photo_credits.json",
-  "country_facts": "https://cdn.jsdelivr.net/gh/your-custom-automations/guessport-content@1af1213554603393bb8686e3c2fa19a77c5174ee/content/country_facts.json",
-  "countries_game": "https://cdn.jsdelivr.net/gh/your-custom-automations/guessport-content@1af1213554603393bb8686e3c2fa19a77c5174ee/content/countries_game.json",
-  "puzzles": "https://cdn.jsdelivr.net/gh/your-custom-automations/guessport-content@1af1213554603393bb8686e3c2fa19a77c5174ee/content/puzzles.json",
-  "spotlight": "https://cdn.jsdelivr.net/gh/your-custom-automations/guessport-content@1af1213554603393bb8686e3c2fa19a77c5174ee/content/spotlight.json"
+  "photo_credits": "https://cdn.jsdelivr.net/gh/your-custom-automations/guessport-content@5775177888333ed70b657d6477744b4d4dcb9f5c/content/photo_credits.json",
+  "country_facts": "https://cdn.jsdelivr.net/gh/your-custom-automations/guessport-content@5775177888333ed70b657d6477744b4d4dcb9f5c/content/country_facts.json",
+  "countries_game": "https://cdn.jsdelivr.net/gh/your-custom-automations/guessport-content@5775177888333ed70b657d6477744b4d4dcb9f5c/content/countries_game.json",
+  "puzzles": "https://cdn.jsdelivr.net/gh/your-custom-automations/guessport-content@5775177888333ed70b657d6477744b4d4dcb9f5c/content/puzzles.json",
+  "spotlight": "https://cdn.jsdelivr.net/gh/your-custom-automations/guessport-content@5775177888333ed70b657d6477744b4d4dcb9f5c/content/spotlight.json"
  },
  "minBuild": 16
 }
