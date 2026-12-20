@@ -56,6 +56,15 @@
    "until": "2027-01-03",
    "from": "Peter, the developer",
    "minBuild": 45
+  },
+  {
+   "id": "gf-e5c28ad9-202612201226",
+   "toAliasHash": "e5c28ad9852a49287a4074ff99959743b49dc00fb5e626111031f1cf074a70b1",
+   "title": "GF Gift",
+   "xp": 500,
+   "boostMinutes": 30,
+   "boostMultiplier": 2,
+   "from": "Peter"
   }
  ]
 }
