@@ -34,7 +34,8 @@
    "boostMinutes": 30,
    "boostMultiplier": 2,
    "from": "Peter, the developer",
-   "minBuild": 36
+   "minBuild": 36,
+   "maxBuild": 44
   },
   {
    "id": "everyone-202611181226",
